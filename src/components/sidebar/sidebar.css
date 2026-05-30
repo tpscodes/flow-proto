@@ -1,0 +1,15 @@
+@media (prefers-reduced-motion: reduce) {
+  .flow-sidebar-panel,
+  .flow-sidebar-panel * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+.flow-sidebar-scroll::-webkit-scrollbar {
+  display: none;
+}
+.flow-sidebar-scroll {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

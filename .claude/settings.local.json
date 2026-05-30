@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir \"C:\\\\Users\\\\tanis\\\\flow-app\\\\.claude\" 2>&1; echo done)",
+      "mcp__Claude_Preview__preview_start",
+      "mcp__d2ad992c-3507-4163-b9db-ee2fa4a0df0f__get_design_context",
+      "Bash(ls \"C:\\\\Users\\\\tanis\\\\flow-app\\\\\"*.png 2>&1)",
+      "Bash(ls /mnt/c/Users/tanis/flow-app/*.png 2>&1)",
+      "Bash(npm run *)",
+      "Bash(npx vite *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173/)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "mcp__d2ad992c-3507-4163-b9db-ee2fa4a0df0f__get_metadata",
+      "mcp__d2ad992c-3507-4163-b9db-ee2fa4a0df0f__search_design_system",
+      "Bash(python3)",
+      "PowerShell(\\(Get-Content \"C:\\\\Users\\\\tanis\\\\flow-app\\\\src\\\\fluent-reference.md\" | Measure-Object -Line\\).Lines)",
+      "Bash(dir \"C:\\\\Users\\\\tanis\\\\flow-app\" /b)",
+      "Bash(findstr /i \"desktop\\\\|\\\\.png\\\\|\\\\.jpg\\\\|\\\\.webp\")",
+      "Bash(dir /s /b \"C:\\\\Users\\\\tanis\\\\Desktop\\\\*.html\")",
+      "Bash(dir /s /b \"C:\\\\Users\\\\tanis\\\\Documents\\\\*.html\")",
+      "Bash(dir /b \"C:\\\\Users\\\\tanis\\\\*.html\")"
+    ]
+  }
+}

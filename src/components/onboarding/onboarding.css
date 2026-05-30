@@ -1,0 +1,12 @@
+/* Radial gradient for Screen 4 — cannot be expressed as inline style */
+.ob-screen4-bg {
+  background: radial-gradient(ellipse at 50% 30%, #EDE9FE 0%, #F5F5F5 60%, #FAFAFA 100%);
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
